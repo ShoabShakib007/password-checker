@@ -1,6 +1,6 @@
 # 🔐 Password Strength & Breach Checker
 
-[![tests](https://github.com/ShoabShakib007/password-checker/actions/workflows/tests.yml/badge.svg)](https://github.com/ShoabShakib007/password-checker/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/python-3.9%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+[![tests](https://github.com/ShoabShakib007/password-checker/actions/workflows/tests.yml/badge.svg)](https://github.com/ShoabShakib007/password-checker/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 A command-line tool that rates password strength, estimates how long it would take to crack, and checks whether the password has appeared in real-world data breaches, **without ever sending the password over the internet**.
 
@@ -70,4 +70,4 @@ The tests use a fake version of the breach API, so they run offline.
 - Working with REST APIs using Python's standard library
 
 ## Requirements
-Python 3.9+ (no external libraries). Internet access is needed for the breach check.
+Python 3.10+ (no external libraries). Internet access is needed for the breach check.
